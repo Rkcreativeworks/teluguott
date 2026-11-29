@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T09:11:57.838Z",
+ "updated": "2026-11-29T09:07:02.615Z",
  "items": [
   {
    "n": "Haiku",
@@ -22,7 +22,9 @@
    "n": "Chiram",
    "from": "ml",
    "p": [
-    "Sun NXT"
+    "Prime Video",
+    "Sun NXT",
+    "Amazon Prime Video with Ads"
    ],
    "link": "https://www.themoviedb.org/movie/1778302"
   },
@@ -36,15 +38,6 @@
    "link": "https://www.themoviedb.org/movie/1735270"
   },
   {
-   "n": "City Lights",
-   "from": "kn",
-   "p": [
-    "Prime Video",
-    "Amazon Prime Video with Ads"
-   ],
-   "link": "https://www.themoviedb.org/movie/1730215"
-  },
-  {
    "n": "America America 2",
    "from": "kn",
    "p": [
@@ -52,6 +45,15 @@
     "Amazon Prime Video with Ads"
    ],
    "link": "https://www.themoviedb.org/movie/1734726"
+  },
+  {
+   "n": "City Lights",
+   "from": "kn",
+   "p": [
+    "Prime Video",
+    "Amazon Prime Video with Ads"
+   ],
+   "link": "https://www.themoviedb.org/movie/1730215"
   },
   {
    "n": "Drishyam: The Conclusion",
@@ -65,6 +67,7 @@
    "n": "Hanuman Ansh",
    "from": "hi",
    "p": [
+    "SonyLIV",
     "Sonyliv Amazon Channel"
    ],
    "link": "https://www.themoviedb.org/movie/1709391"
