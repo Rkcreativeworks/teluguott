@@ -1,22 +1,25 @@
 {
- "updated": "2026-12-04T02:20:57.029Z",
+ "updated": "2026-12-05T09:33:37.209Z",
  "items": [
   {
-   "n": "Haiku",
+   "n": "Scene",
    "from": "ta",
    "p": [
     "Netflix"
    ],
-   "link": "https://www.themoviedb.org/movie/1593350"
+   "link": "https://www.themoviedb.org/movie/1402181"
   },
   {
-   "n": "Anbil Avan",
-   "from": "ta",
+   "n": "Orijinal",
+   "from": "ml",
    "p": [
-    "SonyLIV",
-    "Sonyliv Amazon Channel"
+    "Prime Video",
+    "Lionsgate Play Apple TV Channel",
+    "Lionsgate Play Amazon Channel",
+    "Amazon Prime Video with Ads",
+    " AP International South Cinema Amazon Channel"
    ],
-   "link": "https://www.themoviedb.org/movie/1431738"
+   "link": "https://www.themoviedb.org/movie/1740967"
   },
   {
    "n": "America America 2",
