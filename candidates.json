@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:17:04.556Z",
+ "updated": "2026-12-08T12:08:26.204Z",
  "items": [
   {
    "n": "Scene",
@@ -10,12 +10,23 @@
    "link": "https://www.themoviedb.org/movie/1402181"
   },
   {
+   "n": "Enemy of the Smuggler",
+   "from": "ta",
+   "p": [
+    "Prime Video",
+    "Sun NXT",
+    "Amazon Prime Video with Ads"
+   ],
+   "link": "https://www.themoviedb.org/movie/1800255"
+  },
+  {
    "n": "Orijinal",
    "from": "ml",
    "p": [
     "Prime Video",
     "Lionsgate Play Apple TV Channel",
     "Lionsgate Play Amazon Channel",
+    "ManoramaMAX Amazon Channel",
     "Amazon Prime Video with Ads",
     " AP International South Cinema Amazon Channel"
    ],

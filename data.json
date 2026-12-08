@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:17:04.556Z",
+ "updated": "2026-12-08T12:08:26.204Z",
  "logos": {
   "Netflix": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
   "Prime Video": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
@@ -15,6 +15,7 @@
    "n": "Summer Holidays",
    "t": "Movie",
    "p": [
+    "SonyLIV",
     "Sonyliv Amazon Channel"
    ],
    "d": "2026-12-11",
@@ -22,7 +23,7 @@
    "src": "tmdb",
    "status": "confirmed",
    "how": "justwatch",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "link": "https://www.themoviedb.org/movie/1803837"
   },
   {
@@ -32,11 +33,11 @@
     "ZEE5"
    ],
    "d": "2026-12-04",
-   "poster": "/9InqxdLj1dPNosFTzBTnLnfeB49.jpg",
+   "poster": "/1m1phCCgnCrzTFIPGZbLD8mGo9s.jpg",
    "src": "tmdb",
    "status": "confirmed",
    "how": "justwatch",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "link": "https://www.themoviedb.org/movie/1737773"
   },
   {
@@ -50,7 +51,7 @@
    "src": "tmdb",
    "status": "confirmed",
    "how": "justwatch",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "link": "https://www.themoviedb.org/tv/344186"
   },
   {
@@ -64,7 +65,7 @@
    "src": "tmdb",
    "status": "confirmed",
    "how": "justwatch",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "link": "https://www.themoviedb.org/movie/1496785"
   },
   {
@@ -79,7 +80,7 @@
    "src": "tmdb",
    "status": "confirmed",
    "how": "justwatch",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "link": "https://www.themoviedb.org/movie/1555847"
   },
   {
@@ -163,7 +164,7 @@
    "status": "confirmed",
    "poster": "/oaZFZQtqQFQOdSoaZanDeNQZc25.jpg",
    "how": "justwatch",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "pending": [],
    "link": "https://www.themoviedb.org/movie/1606527"
   },
@@ -179,7 +180,7 @@
    "status": "confirmed",
    "poster": "/zSRlij0VRLLpK12iKK4bUFdA2R2.jpg",
    "how": "justwatch",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "pending": [],
    "link": "https://www.themoviedb.org/movie/1637705"
   },
@@ -209,7 +210,7 @@
    "status": "confirmed",
    "poster": "/cXaCyYYbafVyMrs8rwKmxezBYPJ.jpg",
    "how": "justwatch",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "pending": [],
    "link": "https://www.themoviedb.org/movie/1389379"
   },
@@ -225,7 +226,7 @@
    "status": "confirmed",
    "poster": "/hN2I3bWNDorwrBaYzr4ocNFVDJP.jpg",
    "how": "justwatch",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "pending": [],
    "link": "https://www.themoviedb.org/movie/1772904"
   },
@@ -278,7 +279,7 @@
    "src": "tmdb",
    "status": "confirmed",
    "how": "justwatch",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "link": "https://www.themoviedb.org/movie/1555215"
   },
   {
@@ -329,7 +330,7 @@
    "status": "confirmed",
    "poster": "/lxgQu74WalgmhWnSEqweyYj8fnc.jpg",
    "how": "justwatch",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "pending": [],
    "link": "https://www.themoviedb.org/movie/1261763"
   },
@@ -345,7 +346,7 @@
    "status": "confirmed",
    "poster": "/s3vpAMhZpqbDRNE2Rtx8N6VtqI.jpg",
    "how": "justwatch",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "pending": [],
    "link": "https://www.themoviedb.org/tv/340453"
   },
@@ -386,7 +387,7 @@
    "src": "tmdb",
    "status": "confirmed",
    "how": "justwatch",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "link": "https://www.themoviedb.org/movie/1811964"
   },
   {
@@ -401,7 +402,7 @@
    "src": "tmdb",
    "status": "confirmed",
    "how": "justwatch",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "link": "https://www.themoviedb.org/movie/1428295"
   },
   {
@@ -416,7 +417,7 @@
    "src": "tmdb",
    "status": "confirmed",
    "how": "justwatch",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "link": "https://www.themoviedb.org/movie/1456196"
   },
   {
@@ -444,7 +445,7 @@
    "status": "confirmed",
    "poster": "/smghVMoMWSIFi5dgIz4w1UIcEcY.jpg",
    "how": "justwatch",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "pending": [],
    "link": "https://www.themoviedb.org/movie/1376856"
   },
@@ -527,7 +528,7 @@
    "status": "confirmed",
    "poster": "/pXf3VlwaCgxvS7kvQlQ3QBwjZpy.jpg",
    "how": "justwatch",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "pending": [],
    "link": "https://www.themoviedb.org/movie/1408158"
   },
@@ -543,7 +544,7 @@
    "status": "confirmed",
    "poster": "/gMN8kkciIx3abnABV3KJy6DnDgN.jpg",
    "how": "justwatch",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "pending": [],
    "link": "https://www.themoviedb.org/movie/1604274"
   },
@@ -585,7 +586,7 @@
    "status": "confirmed",
    "poster": "/p8NASLkwMuWJMzncvNViscP6hgj.jpg",
    "how": "justwatch",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "pending": [],
    "link": "https://www.themoviedb.org/movie/1669281"
   },
@@ -617,7 +618,7 @@
    "status": "confirmed",
    "poster": "/92JTzrsDpqPlXCv6O1u3DIxDAso.jpg",
    "how": "justwatch",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "pending": [
     "ETV Win"
    ],
