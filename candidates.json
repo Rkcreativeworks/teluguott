@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:44:08.577Z",
+ "updated": "2026-12-11T16:54:28.681Z",
  "items": [
   {
    "n": "Scene",
@@ -20,6 +20,17 @@
    "link": "https://www.themoviedb.org/movie/1800255"
   },
   {
+   "n": "Bouma",
+   "from": "ml",
+   "p": [
+    "Netflix",
+    "Prime Video",
+    "VI movies and tv",
+    "Amazon Prime Video with Ads"
+   ],
+   "link": "https://www.themoviedb.org/movie/1733518"
+  },
+  {
    "n": "Orijinal",
    "from": "ml",
    "p": [
@@ -33,15 +44,20 @@
    "link": "https://www.themoviedb.org/movie/1740967"
   },
   {
-   "n": "Bouma",
+   "n": "L&O - Law and Order",
    "from": "ml",
    "p": [
-    "Netflix",
-    "Prime Video",
-    "VI movies and tv",
-    "Amazon Prime Video with Ads"
+    "ManoramaMAX Amazon Channel"
    ],
-   "link": "https://www.themoviedb.org/movie/1733518"
+   "link": "https://www.themoviedb.org/movie/1588472"
+  },
+  {
+   "n": "Aaram",
+   "from": "ml",
+   "p": [
+    "Sonyliv Amazon Channel"
+   ],
+   "link": "https://www.themoviedb.org/movie/1624274"
   },
   {
    "n": "America America 2",
@@ -70,6 +86,14 @@
     "Sonyliv Amazon Channel"
    ],
    "link": "https://www.themoviedb.org/movie/1709391"
+  },
+  {
+   "n": "Prahaar: The Untold Story of Ujjwal Nikam",
+   "from": "hi",
+   "p": [
+    "Netflix"
+   ],
+   "link": "https://www.themoviedb.org/movie/1081010"
   }
  ]
 }
