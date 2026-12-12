@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:54:28.681Z",
+ "updated": "2026-12-12T15:53:30.348Z",
  "items": [
   {
    "n": "Scene",
@@ -10,14 +10,12 @@
    "link": "https://www.themoviedb.org/movie/1402181"
   },
   {
-   "n": "Enemy of the Smuggler",
+   "n": "John Doe",
    "from": "ta",
    "p": [
-    "Prime Video",
-    "Sun NXT",
-    "Amazon Prime Video with Ads"
+    "Netflix"
    ],
-   "link": "https://www.themoviedb.org/movie/1800255"
+   "link": "https://www.themoviedb.org/movie/1655020"
   },
   {
    "n": "Bouma",
@@ -31,6 +29,23 @@
    "link": "https://www.themoviedb.org/movie/1733518"
   },
   {
+   "n": "Aaram",
+   "from": "ml",
+   "p": [
+    "SonyLIV",
+    "Sonyliv Amazon Channel"
+   ],
+   "link": "https://www.themoviedb.org/movie/1624274"
+  },
+  {
+   "n": "L&O - Law and Order",
+   "from": "ml",
+   "p": [
+    "ManoramaMAX Amazon Channel"
+   ],
+   "link": "https://www.themoviedb.org/movie/1588472"
+  },
+  {
    "n": "Orijinal",
    "from": "ml",
    "p": [
@@ -42,50 +57,6 @@
     " AP International South Cinema Amazon Channel"
    ],
    "link": "https://www.themoviedb.org/movie/1740967"
-  },
-  {
-   "n": "L&O - Law and Order",
-   "from": "ml",
-   "p": [
-    "ManoramaMAX Amazon Channel"
-   ],
-   "link": "https://www.themoviedb.org/movie/1588472"
-  },
-  {
-   "n": "Aaram",
-   "from": "ml",
-   "p": [
-    "Sonyliv Amazon Channel"
-   ],
-   "link": "https://www.themoviedb.org/movie/1624274"
-  },
-  {
-   "n": "America America 2",
-   "from": "kn",
-   "p": [
-    "Prime Video",
-    "Amazon Prime Video with Ads"
-   ],
-   "link": "https://www.themoviedb.org/movie/1734726"
-  },
-  {
-   "n": "Drishyam: The Conclusion",
-   "from": "hi",
-   "p": [
-    "Netflix"
-   ],
-   "link": "https://www.themoviedb.org/movie/1269325"
-  },
-  {
-   "n": "Hanuman Ansh",
-   "from": "hi",
-   "p": [
-    "Netflix",
-    "SonyLIV",
-    "Netflix Kids",
-    "Sonyliv Amazon Channel"
-   ],
-   "link": "https://www.themoviedb.org/movie/1709391"
   },
   {
    "n": "Prahaar: The Untold Story of Ujjwal Nikam",
