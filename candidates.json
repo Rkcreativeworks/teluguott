@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:36:02.413Z",
+ "updated": "2026-12-18T06:57:50.804Z",
  "items": [
   {
    "n": "Scene",
@@ -43,19 +43,6 @@
    "link": "https://www.themoviedb.org/movie/1588472"
   },
   {
-   "n": "Orijinal",
-   "from": "ml",
-   "p": [
-    "Prime Video",
-    "Lionsgate Play Apple TV Channel",
-    "Lionsgate Play Amazon Channel",
-    "ManoramaMAX Amazon Channel",
-    "Amazon Prime Video with Ads",
-    " AP International South Cinema Amazon Channel"
-   ],
-   "link": "https://www.themoviedb.org/movie/1740967"
-  },
-  {
    "n": "Nayyi Navelli",
    "from": "hi",
    "p": [
@@ -71,6 +58,15 @@
     "Netflix"
    ],
    "link": "https://www.themoviedb.org/movie/1081010"
+  },
+  {
+   "n": "Courage",
+   "from": "hi",
+   "p": [
+    "Prime Video",
+    "Amazon Prime Video with Ads"
+   ],
+   "link": "https://www.themoviedb.org/movie/1425798"
   }
  ]
 }
