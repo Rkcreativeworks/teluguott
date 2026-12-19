@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-18T06:57:50.804Z",
+ "updated": "2026-12-19T06:44:54.574Z",
  "items": [
   {
-   "n": "Scene",
+   "n": "O.M: Operation Mole",
    "from": "ta",
    "p": [
     "Netflix"
    ],
-   "link": "https://www.themoviedb.org/movie/1402181"
+   "link": "https://www.themoviedb.org/movie/1384528"
   },
   {
    "n": "John Doe",
@@ -43,6 +43,22 @@
    "link": "https://www.themoviedb.org/movie/1588472"
   },
   {
+   "n": "Aghosham",
+   "from": "ml",
+   "p": [
+    " AP International South Cinema Amazon Channel"
+   ],
+   "link": "https://www.themoviedb.org/movie/1516545"
+  },
+  {
+   "n": "Chor Nikal Ke Bhaga 2",
+   "from": "hi",
+   "p": [
+    "Netflix"
+   ],
+   "link": "https://www.themoviedb.org/movie/1417487"
+  },
+  {
    "n": "Nayyi Navelli",
    "from": "hi",
    "p": [
@@ -58,6 +74,14 @@
     "Netflix"
    ],
    "link": "https://www.themoviedb.org/movie/1081010"
+  },
+  {
+   "n": "Udta Teer",
+   "from": "hi",
+   "p": [
+    "Netflix"
+   ],
+   "link": "https://www.themoviedb.org/movie/1375156"
   },
   {
    "n": "Courage",
