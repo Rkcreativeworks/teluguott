@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:47:11.729Z",
+ "updated": "2026-12-23T07:38:53.288Z",
  "items": [
   {
    "n": "O.M: Operation Mole",
@@ -59,6 +59,14 @@
    "link": "https://www.themoviedb.org/movie/1417487"
   },
   {
+   "n": "Udta Teer",
+   "from": "hi",
+   "p": [
+    "Netflix"
+   ],
+   "link": "https://www.themoviedb.org/movie/1375156"
+  },
+  {
    "n": "Nayyi Navelli",
    "from": "hi",
    "p": [
@@ -66,14 +74,6 @@
     "Amazon Prime Video with Ads"
    ],
    "link": "https://www.themoviedb.org/movie/1654581"
-  },
-  {
-   "n": "Udta Teer",
-   "from": "hi",
-   "p": [
-    "Netflix"
-   ],
-   "link": "https://www.themoviedb.org/movie/1375156"
   },
   {
    "n": "Prahaar: The Untold Story of Ujjwal Nikam",
