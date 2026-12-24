@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:38:53.288Z",
+ "updated": "2026-12-24T07:42:41.668Z",
  "items": [
   {
    "n": "O.M: Operation Mole",
@@ -16,6 +16,14 @@
     "Netflix"
    ],
    "link": "https://www.themoviedb.org/movie/1655020"
+  },
+  {
+   "n": "Sathyavan Savithiri",
+   "from": "ta",
+   "p": [
+    "ZEE5"
+   ],
+   "link": "https://www.themoviedb.org/movie/1540824"
   },
   {
    "n": "Bouma",
@@ -46,6 +54,7 @@
    "n": "Aghosham",
    "from": "ml",
    "p": [
+    "ManoramaMAX Amazon Channel",
     " AP International South Cinema Amazon Channel"
    ],
    "link": "https://www.themoviedb.org/movie/1516545"
