@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:42:41.668Z",
+ "updated": "2026-12-25T07:55:23.329Z",
  "items": [
   {
    "n": "O.M: Operation Mole",
@@ -24,14 +24,6 @@
     "ZEE5"
    ],
    "link": "https://www.themoviedb.org/movie/1540824"
-  },
-  {
-   "n": "Bouma",
-   "from": "ml",
-   "p": [
-    "Netflix"
-   ],
-   "link": "https://www.themoviedb.org/movie/1733518"
   },
   {
    "n": "Aaram",
@@ -91,6 +83,15 @@
     "Netflix"
    ],
    "link": "https://www.themoviedb.org/movie/1081010"
+  },
+  {
+   "n": "Doosra",
+   "from": "hi",
+   "p": [
+    "Prime Video",
+    "Amazon Prime Video with Ads"
+   ],
+   "link": "https://www.themoviedb.org/movie/1794929"
   },
   {
    "n": "Courage",
