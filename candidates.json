@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:38:01.491Z",
+ "updated": "2026-12-27T07:36:33.247Z",
  "items": [
   {
    "n": "O.M: Operation Mole",
@@ -33,6 +33,22 @@
     "Netflix"
    ],
    "link": "https://www.themoviedb.org/movie/1704200"
+  },
+  {
+   "n": "Cosmic Samson",
+   "from": "ml",
+   "p": [
+    "Netflix"
+   ],
+   "link": "https://www.themoviedb.org/movie/1179380"
+  },
+  {
+   "n": "Bachelor Party D'eux",
+   "from": "ml",
+   "p": [
+    "ZEE5"
+   ],
+   "link": "https://www.themoviedb.org/movie/1533928"
   },
   {
    "n": "Aghosham",
@@ -85,6 +101,15 @@
    "link": "https://www.themoviedb.org/movie/1772549"
   },
   {
+   "n": "Haiwaan",
+   "from": "hi",
+   "p": [
+    "SonyLIV",
+    "Sonyliv Amazon Channel"
+   ],
+   "link": "https://www.themoviedb.org/movie/1475799"
+  },
+  {
    "n": "Tu Hai Meri Kiran",
    "from": "hi",
    "p": [
@@ -94,12 +119,12 @@
    "link": "https://www.themoviedb.org/movie/1785611"
   },
   {
-   "n": "Haiwaan",
+   "n": "Nakhrewaalii",
    "from": "hi",
    "p": [
-    "Sonyliv Amazon Channel"
+    "Netflix"
    ],
-   "link": "https://www.themoviedb.org/movie/1475799"
+   "link": "https://www.themoviedb.org/movie/1202167"
   },
   {
    "n": "Doosra",
