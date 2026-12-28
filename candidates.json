@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:36:33.247Z",
+ "updated": "2026-12-28T08:37:35.418Z",
  "items": [
   {
    "n": "O.M: Operation Mole",
@@ -51,6 +51,17 @@
    "link": "https://www.themoviedb.org/movie/1533928"
   },
   {
+   "n": "Crime 302",
+   "from": "ml",
+   "p": [
+    "Prime Video",
+    "ManoramaMAX Amazon Channel",
+    "Amazon Prime Video with Ads",
+    " AP International South Cinema Amazon Channel"
+   ],
+   "link": "https://www.themoviedb.org/movie/1788020"
+  },
+  {
    "n": "Aghosham",
    "from": "ml",
    "p": [
@@ -77,14 +88,6 @@
    "link": "https://www.themoviedb.org/movie/1417487"
   },
   {
-   "n": "Udta Teer",
-   "from": "hi",
-   "p": [
-    "Netflix"
-   ],
-   "link": "https://www.themoviedb.org/movie/1375156"
-  },
-  {
    "n": "Adhure Hum Adhure Tum",
    "from": "hi",
    "p": [
@@ -99,6 +102,22 @@
     "Netflix"
    ],
    "link": "https://www.themoviedb.org/movie/1772549"
+  },
+  {
+   "n": "Udta Teer",
+   "from": "hi",
+   "p": [
+    "Netflix"
+   ],
+   "link": "https://www.themoviedb.org/movie/1375156"
+  },
+  {
+   "n": "Nakhrewaalii",
+   "from": "hi",
+   "p": [
+    "Netflix"
+   ],
+   "link": "https://www.themoviedb.org/movie/1202167"
   },
   {
    "n": "Haiwaan",
@@ -117,14 +136,6 @@
     "Amazon Prime Video with Ads"
    ],
    "link": "https://www.themoviedb.org/movie/1785611"
-  },
-  {
-   "n": "Nakhrewaalii",
-   "from": "hi",
-   "p": [
-    "Netflix"
-   ],
-   "link": "https://www.themoviedb.org/movie/1202167"
   },
   {
    "n": "Doosra",
