@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:37:35.418Z",
+ "updated": "2026-12-29T08:41:16.504Z",
  "items": [
   {
    "n": "O.M: Operation Mole",
@@ -88,20 +88,20 @@
    "link": "https://www.themoviedb.org/movie/1417487"
   },
   {
-   "n": "Adhure Hum Adhure Tum",
-   "from": "hi",
-   "p": [
-    "Netflix"
-   ],
-   "link": "https://www.themoviedb.org/movie/1395907"
-  },
-  {
    "n": "Pehla Pyaar Doosri Baar",
    "from": "hi",
    "p": [
     "Netflix"
    ],
    "link": "https://www.themoviedb.org/movie/1772549"
+  },
+  {
+   "n": "Adhure Hum Adhure Tum",
+   "from": "hi",
+   "p": [
+    "Netflix"
+   ],
+   "link": "https://www.themoviedb.org/movie/1395907"
   },
   {
    "n": "Udta Teer",
@@ -112,14 +112,6 @@
    "link": "https://www.themoviedb.org/movie/1375156"
   },
   {
-   "n": "Nakhrewaalii",
-   "from": "hi",
-   "p": [
-    "Netflix"
-   ],
-   "link": "https://www.themoviedb.org/movie/1202167"
-  },
-  {
    "n": "Haiwaan",
    "from": "hi",
    "p": [
@@ -127,6 +119,14 @@
     "Sonyliv Amazon Channel"
    ],
    "link": "https://www.themoviedb.org/movie/1475799"
+  },
+  {
+   "n": "Nakhrewaalii",
+   "from": "hi",
+   "p": [
+    "Netflix"
+   ],
+   "link": "https://www.themoviedb.org/movie/1202167"
   },
   {
    "n": "Tu Hai Meri Kiran",
