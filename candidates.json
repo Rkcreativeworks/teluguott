@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:41:16.504Z",
+ "updated": "2026-12-30T08:18:06.685Z",
  "items": [
   {
    "n": "O.M: Operation Mole",
@@ -112,6 +112,14 @@
    "link": "https://www.themoviedb.org/movie/1375156"
   },
   {
+   "n": "Nakhrewaalii",
+   "from": "hi",
+   "p": [
+    "Netflix"
+   ],
+   "link": "https://www.themoviedb.org/movie/1202167"
+  },
+  {
    "n": "Haiwaan",
    "from": "hi",
    "p": [
@@ -119,14 +127,6 @@
     "Sonyliv Amazon Channel"
    ],
    "link": "https://www.themoviedb.org/movie/1475799"
-  },
-  {
-   "n": "Nakhrewaalii",
-   "from": "hi",
-   "p": [
-    "Netflix"
-   ],
-   "link": "https://www.themoviedb.org/movie/1202167"
   },
   {
    "n": "Tu Hai Meri Kiran",
