@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:21:01.356Z",
+ "updated": "2027-01-01T08:44:52.599Z",
  "items": [
   {
    "n": "O.M: Operation Mole",
@@ -80,14 +80,6 @@
    "link": "https://www.themoviedb.org/movie/1805816"
   },
   {
-   "n": "Chor Nikal Ke Bhaga 2",
-   "from": "hi",
-   "p": [
-    "Netflix"
-   ],
-   "link": "https://www.themoviedb.org/movie/1417487"
-  },
-  {
    "n": "Pehla Pyaar Doosri Baar",
    "from": "hi",
    "p": [
@@ -104,20 +96,20 @@
    "link": "https://www.themoviedb.org/movie/1395907"
   },
   {
-   "n": "Udta Teer",
-   "from": "hi",
-   "p": [
-    "Netflix"
-   ],
-   "link": "https://www.themoviedb.org/movie/1375156"
-  },
-  {
    "n": "Nakhrewaalii",
    "from": "hi",
    "p": [
     "Netflix"
    ],
    "link": "https://www.themoviedb.org/movie/1202167"
+  },
+  {
+   "n": "Udta Teer",
+   "from": "hi",
+   "p": [
+    "Netflix"
+   ],
+   "link": "https://www.themoviedb.org/movie/1375156"
   },
   {
    "n": "Haiwaan",
